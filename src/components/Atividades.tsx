@@ -4,6 +4,7 @@ import pincel from "../assets/ilustracoes/pincel.svg";
 import amigoScriptum from "../assets/fotos/amigo-scriptum-cartas-afetos-2026.png";
 import oficina from "../assets/fotos/oficina-quem-sou-eu-depois-da-escola-2026.jpeg";
 import desafio from "../assets/fotos/desafio-onde-a-arte-mora-2026.png";
+import espiral from "../assets/rabiscos/espiral.png";
 import "./Atividades.css";
 
 export default function Atividades() {
@@ -76,6 +77,12 @@ export default function Atividades() {
               <br />
               ferramenta de cuidado.
             </h2>
+            <img
+              src={espiral}
+              alt=""
+              className="atividades-decoration"
+              aria-hidden="true"
+            />
           </div>
           <div className="atividades-intro-col">
             <p className="atividades-intro">
